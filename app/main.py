@@ -98,3 +98,12 @@ async def root():
         "health": "/api/v1/health",
         "powered_by": "RapidAPI"
     }
+
+@app.get("/health", tags=["Health"])
+async def health_redirect():
+    return {
+        "status": "ok",
+        "message": "Resume Keyword Match API is running",
+        "version": "1.0.0",
+        "api_name": "Resume Keyword Match API"
+    }

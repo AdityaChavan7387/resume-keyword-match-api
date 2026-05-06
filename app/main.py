@@ -24,13 +24,11 @@ app = FastAPI(
         "and improvement suggestions. Includes ATS compatibility scoring."
     ),
     version="1.0.0",
-    contact={
-        "name": "Resume Match API Support",
-        "url": "https://rapidapi.com"
-    },
+    contact={"name": "Resume Match API Support", "url": "https://rapidapi.com"},
     license_info={"name": "MIT"},
-    docs_url="/docs",
-    redoc_url="/redoc"
+    docs_url=None,
+    redoc_url=None,
+    openapi_url=None
 )
 
 # ── CORS ──
